@@ -1,6 +1,6 @@
 # Manifest investigation logs
 
-This page indexes the reports migrated from the `logs/manifests` directory in [kirobucket](https://github.com/kiro5678/kirobucket).
+This page indexes the reports migrated from the logs/manifests directory in [kirobucket](https://github.com/kiro5678/kirobucket).
 
 The original repository files are retained until the Wiki copy and all references are verified.
 
